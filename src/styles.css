@@ -177,7 +177,7 @@ a{color:inherit}
 .topic-card-index{position:absolute;top:10px;left:15px;color:var(--muted);font:700 10px Manrope;letter-spacing:.5px;line-height:1}
 .topic-card-count{font:700 10px Manrope;color:var(--text-soft)}
 .topic-card-count span{font:400 9px 'Inter';color:var(--muted)}
-.topic-card h3{font:800 15px Manrope;letter-spacing:-.25px;color:var(--text);margin:15px 0 3px}
+.topic-card-title{font:800 15px Manrope;letter-spacing:-.25px;color:var(--text);margin:15px 0 3px}
 .topic-arabic{font-family:'Inter',sans-serif;font-size:11px;color:var(--accent);font-weight:600}
 .topic-card p{min-height:35px;margin:9px 0 13px;font-size:10px;line-height:1.7;color:var(--muted-strong)}
 .topic-card-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:9px;color:var(--muted)}
@@ -500,9 +500,9 @@ a{color:inherit}
 html { scroll-padding-top: 88px; }
 body { font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.65; }
 .welcome-row h1, .page-intro h1, .topic-hero h1, .article-heading h1,
-.section-heading h2, .reading-section h2, .learning-section > h2, .topic-card h3 { font-family: 'Fraunces', Georgia, serif; }
+.section-heading h2, .reading-section h2, .learning-section > h2, .topic-card-title { font-family: 'Fraunces', Georgia, serif; }
 h1, h2, h3, .brand-copy strong, .stat-card > strong, .section-heading h2,
-.topic-card h3, .topic-hero h1, .article-heading h1, .reading-section h2,
+.topic-card-title, .topic-hero h1, .article-heading h1, .reading-section h2,
 .learning-section > h2, .vocab-main strong, .phrase-card strong, .structure-row strong {
   font-family: 'Fraunces', Georgia, serif;
   font-weight: 600;
@@ -530,7 +530,7 @@ h1, h2, h3, .brand-copy strong, .stat-card > strong, .section-heading h2,
 .topic-card, .stat-card, .article-row, .reading-card, .phrase-card, .quiz-card,
 .word-collection, .vocabulary-table { border-radius: 16px; }
 .topic-card { padding: 21px; }
-.topic-card h3 { font-size: 19px; }
+.topic-card-title { font-size: 19px; }
 .topic-card p { font-size: 12px; line-height: 1.75; }
 .stat-card { padding: 19px; }
 .stat-card .stat-label { font-size: 11px; }
@@ -608,7 +608,7 @@ h1, h2, h3, .brand-copy strong, .stat-card > strong, .section-heading h2,
   .text-link { font-size: 10px; white-space: nowrap; }
   .topic-grid { grid-template-columns: 1fr; gap: 10px; }
   .topic-card { min-height: 0; padding: 17px; }
-  .topic-card h3 { font-size: 18px; }
+  .topic-card-title { font-size: 18px; }
   .library-toolbar { align-items: stretch; flex-direction: column; }
   .search-field { width: 100%; max-width: none; }
   .toolbar-note { display: none; }
@@ -712,7 +712,7 @@ h1, h2, h3, .brand-copy strong, .stat-card > strong, .section-heading h2,
 .topic-card-top { padding-top: 18px; }
 .topic-icon { width: 41px; height: 41px; border-radius: 13px; }
 .topic-card-count { font-size: 11px; }
-.topic-card h3 { margin-top: 16px; font-size: 19px; line-height: 1.3; }
+.topic-card-title { margin-top: 16px; font-size: 19px; line-height: 1.3; }
 .topic-arabic { font-size: 12px; }
 .topic-priority-badge { align-self: flex-start; margin-top: 9px; }
 .topic-card p { min-height: 38px; margin: 9px 0 10px; font-size: 11px; }
@@ -1560,7 +1560,7 @@ body{font-family:'Inter',sans-serif;letter-spacing:0}
 .section-heading p{font-size:12px}
 .topic-grid{gap:16px}
 .topic-card{min-height:230px;padding:21px;border-radius:18px;background:var(--surface-raised);box-shadow:var(--shadow-sm)}
-.topic-card h3{font:600 18px 'Fraunces',serif;letter-spacing:0;margin:17px 0 4px}
+.topic-card-title{font:600 18px 'Fraunces',serif;letter-spacing:0;margin:17px 0 4px}
 .topic-card p{font-size:11px;line-height:1.8}
 .topic-icon{width:42px;height:42px;border-radius:13px}
 .topic-card-bottom{font-size:10px}
@@ -1619,7 +1619,7 @@ body{font-family:'Inter',sans-serif;letter-spacing:0}
   .section-heading h2{font-size:24px}
   .topic-grid{grid-template-columns:1fr}
   .topic-card{min-height:196px;padding:17px}
-  .topic-card h3{font-size:18px}
+  .topic-card-title{font-size:18px}
   .topic-hero{padding:25px 21px}
   .topic-hero h1,.article-heading h1{font-size:34px}
   .article-row{padding:15px 13px}
@@ -1647,7 +1647,7 @@ body{font-family:'Inter',sans-serif;letter-spacing:0}
 .topic-card:hover .topic-card-image img{transform:scale(1.055);filter:saturate(.95)}
 .topic-card-index{position:absolute;z-index:2;top:14px;left:17px;color:#fff;font:500 11px 'Fraunces',serif;letter-spacing:1px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
 .topic-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:1px}
-.topic-card h3{margin:12px 0 4px}
+.topic-card-title{margin:12px 0 4px}
 .topic-card .topic-arabic{margin-bottom:8px}
 .topic-card .topic-priority-badge{align-self:flex-start;margin:0 0 9px}
 .topic-card p{margin:0 0 7px}
@@ -1836,7 +1836,7 @@ html[data-theme="dark"] .reference-welcome h1{color:#d8e8d8}
 .topic-card:hover .topic-card-image img{transform:scale(1.045)}
 .topic-card-index{position:absolute;left:13px;top:13px;background:rgba(250,248,242,.92);color:#1b513a;border-radius:30px;padding:5px 10px;font-size:11px;font-weight:700;letter-spacing:1px}
 .topic-card-top{align-items:center}
-.topic-card h3{font:600 23px/1.15 'Fraunces',Georgia,serif;margin:12px 0 4px}
+.topic-card-title{font:600 23px/1.15 'Fraunces',Georgia,serif;margin:12px 0 4px}
 .topic-arabic{font-size:13px;direction:rtl;text-align:left;color:var(--muted);margin-bottom:10px}
 .topic-priority-badge{display:inline-flex;width:max-content;border-radius:30px;padding:5px 9px;font-size:10px}
 .topic-card p{font-size:12px;line-height:1.65;margin:10px 0 6px}
