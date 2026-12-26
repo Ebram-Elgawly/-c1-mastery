@@ -849,7 +849,7 @@ function TopicCard({ topic, number, total, done, onClick }: { topic: Topic; numb
   return (
     <button className="topic-card" onClick={onClick}>
       <span className="topic-card-image"><img src={topicImages[topic.id] || editorialFallbackImage} alt="" loading="lazy" decoding="async" onError={event => { const image = event.currentTarget; if (image.dataset.fallbackApplied !== "true" && image.src !== editorialFallbackImage) { image.dataset.fallbackApplied = "true"; image.src = editorialFallbackImage; } else { image.style.display = "none"; } }} /><span className="topic-card-index" aria-label={"Thema " + number}>{String(number).padStart(2, "0")}</span></span><div className="topic-card-top"><span className="topic-icon">{topicIcon(topic)}</span><span className="topic-card-count">{done}/{articleTotal} <span>Artikel</span></span></div>
-      <h3>{topic.title}</h3>
+      <span className="topic-card-title">{topic.title}</span>
       <div className="topic-arabic">{topic.ar}</div>
       <div className={'topic-priority-badge ' + priorityClass}>{priorityLabel}</div>
       <p>{topic.desc}</p>
